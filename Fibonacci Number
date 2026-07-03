@@ -1,0 +1,18 @@
+class Solution {
+public:
+    int fib(int n) {
+        // fib(0)=0
+        //fib(1)=1
+        long long int N = n;
+        if(N==0){
+           return 0;
+        }
+        else if(N==1){
+            return 1;
+        }
+        else{
+         int result = fib(N-1)+ fib(N-2);
+            return result;
+        }
+    }
+};
